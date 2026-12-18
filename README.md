@@ -1,12 +1,8 @@
-👋 Hi, I’m an aspiring Software Development Engineer (SDE) and Data Engineer. 
+👋 Hi, I’m an aspiring ML Engineer and Data Scientist. 
 
-🚀 I specialize in building efficient applications, managing robust databases, and solving complex algorithmic challenges.<br/>
-🛠️ Tech Stack: Python, SQL, and Data Engineering pipelines.<br/>
+🚀 I specialize in building predictive models, analyzing complex datasets, and turning raw data into actionable insights.<br/>
+🛠️ Tech Stack: Python, SQL, Numpy, Pandas, Scikit-learn and Machine Learning Algorithms.<br/>
 📈 Passionate about continuous learning, optimizing system performance, and transforming data into meaningful solutions.<br/>
-
-# 💫 About Me:
-👋 Hi, I’m an aspiring Software Development Engineer (SDE) and Data Engineer. <br>🚀 I specialize in building efficient applications, managing robust databases, and solving complex algorithmic challenges.<br>🛠️ Tech Stack: Python, SQL, C++, and Data Engineering pipelines.<br>📈 Passionate about continuous learning, optimizing system performance, and transforming data into meaningful solutions.
-
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/naresh_jayakumar_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/naresh-jayakumar/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:naresh131004@gmail.com) 
